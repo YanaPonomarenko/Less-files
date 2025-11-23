@@ -1,0 +1,3 @@
+﻿  Source.cpp
+C:\Users\ypono\source\repos\pv_521\Files\Source.cpp(68,40): warning C4267: '+=': conversion from 'size_t' to 'int', possible loss of data
+  Files.vcxproj -> C:\Users\ypono\source\repos\pv_521\x64\Debug\Files.exe
